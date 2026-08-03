@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        {
+          "header": "Origin",
+          "operation": "set",
+          "value": "https://example.com"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "*://example.com/*",
+      "resourceTypes": ["xmlhttprequest"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": {
+      "type": "modifyHeaders",
+      "requestHeaders": [
+        {
+          "header": "Origin",
+          "operation": "set",
+          "value": "https://example.co.jp"
+        }
+      ]
+    },
+    "condition": {
+      "urlFilter": "*://example.co.jp/*",
+      "resourceTypes": ["xmlhttprequest"]
+    }
+  }
+]

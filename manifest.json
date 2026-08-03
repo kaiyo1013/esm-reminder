@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "esm Reminder",
+  "version": "1.0.2",
+  "action": {
+    "default_popup": "index.html",
+    "default_icon": "esm.png"
+  },
+  "icons": {
+    "48": "esm.png"
+  },
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "tabs",
+    "notifications",
+    "alarms",
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://example.com/*"
+  ],
+  "background": {
+    "service_worker": "./src/infra/background.ts"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
